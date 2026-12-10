@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      10.998421669006348,
+      26.321075439453125,
+      11.061432838439941
+    ],
+    "bounds_min": [
+      -11.098151206970215,
+      0.0,
+      -10.999258041381836
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 57.62582778930664,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.049864768981933594,
+      13.160537719726562,
+      0.031087398529052734
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 64,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 57.62582778930664,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 199640,
+    "vertex_count": 101215,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 3878144,
+    "path": "\\\\?\\C:\\github\\eco-intent\\ficus-virens\\dist\\ficus-virens.10d",
+    "sha256": "281eb7fbe245c32d099410a6668a79c8121cd2848515eb122842839277ffd330"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 248585,
+      "camera_distance_applied": 57.62582778930664,
+      "camera_distance_requested": 57.62582778930664,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.049864768981933594,
+        13.160537719726562,
+        0.031087398529052734
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "bdc6ff5d1234c641d0bc021eb911b339dfa657d2b23b6df267295521fe24a538",
+      "width": 2048
+    },
+    {
+      "bytes": 259322,
+      "camera_distance_applied": 57.62582778930664,
+      "camera_distance_requested": 57.62582778930664,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.049864768981933594,
+        13.160537719726562,
+        0.031087398529052734
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "b66561ed99d659f9b753e15875f3cfecdb6e4786290f31488845517a2f82da3d",
+      "width": 2048
+    },
+    {
+      "bytes": 290064,
+      "camera_distance_applied": 57.62582778930664,
+      "camera_distance_requested": 57.62582778930664,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.049864768981933594,
+        13.160537719726562,
+        0.031087398529052734
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "d9ccff64c1106804c5fb3b162b84ac7d8cfc443832726b07e8b29f3b65f5a939",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-26",
+  "slug": "ficus-virens",
+  "inspected_by_generator": false
+}
