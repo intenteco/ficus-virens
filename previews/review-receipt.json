@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 3878144,
-    "path": "\\\\?\\C:\\github\\eco-intent\\ficus-virens\\dist\\ficus-virens.10d",
+    "path": "\\/?/<workspace>/eco-intent\\ficus-virens/dist\\ficus-virens.10d",
     "sha256": "281eb7fbe245c32d099410a6668a79c8121cd2848515eb122842839277ffd330"
   },
   "textures": {

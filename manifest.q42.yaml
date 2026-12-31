@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/ficus-virens"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/ficus-virens"
 "@type": "HypermediaAssetManifest"
 name: "ficus-virens"
 slug: "ficus-virens"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:d91ca1ab9beacc83b1df60d9df6d59e997d8696c22c5ce56254872a93739154f"
   pre_upgrade_sha256: "d91ca1ab9beacc83b1df60d9df6d59e997d8696c22c5ce56254872a93739154f"
+
+spatial_boundaries:
+  aabb_min_m: [-11.0664, -0.0009, -11.0092]
+  aabb_max_m: [11.0248, 26.3642, 11.0041]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
